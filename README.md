@@ -30,7 +30,15 @@ Sona College of Technology, Salem
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-# 🚀 Projects
+# GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=hari-raj&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=hari-raj&layout=compact&theme=tokyonight)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=hari-raj&theme=tokyonight)
+
+# Projects
 MediScan AI – AI-powered healthcare application (In Progress)
 Building practical software projects and becoming a skilled Software Developer.
 
